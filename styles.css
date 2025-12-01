@@ -2,6 +2,53 @@
    K&D Pools Maintenance Site - Main Styles
    ======================================== */
 
+/* Site Header */
+.site-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    padding: 1rem 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    height: 40px;
+    width: auto;
+}
+
+.header-phone {
+    color: var(--white);
+    font-weight: 600;
+    font-size: 1.125rem;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.header-phone:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* Footer Logo */
+.footer-logo {
+    margin-bottom: 1rem;
+    filter: brightness(0) invert(1);
+}
+
 /* Hero Section */
 .hero {
     position: relative;
